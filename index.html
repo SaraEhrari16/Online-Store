@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shop</title>
+    <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="./images/ChatGPT Image Apr 19, 2026, 12_03_10 PM.png">
+</head>
+<body>
+<!-- HEADER SECTION  -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom fixed-top p-2"> 
+    <div class="container">
+       <a class="navbar-brand fw-bold" href="index.html"> 
+        <i class="fa-solid fa-store"></i> Online Shop
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"> 
+        <span class="navbar-toggler-icon"></span> 
+      </button>
+       <div class="collapse navbar-collapse" id="mainNav"> 
+        <ul class="navbar-nav ms-auto"> 
+          <li class="nav-item"> 
+            <a class="nav-link active" href="#home"> 
+              <i class="fa-solid fa-house"></i> Home 
+            </a>
+           </li> 
+           <li class="nav-item"> 
+            <a class="nav-link" href="#about"> 
+              <i class="fa-solid fa-circle-info"></i> About us 
+            </a> 
+          </li> 
+          <li class="nav-item"> 
+            <a class="nav-link " href="#cart"> 
+              <i class="fa-solid fa-cart-shopping"></i> Cart </a> 
+            </li> 
+            <li class="nav-item"> 
+              <a class="nav-link" href="#contact"> 
+                <i class="fa-solid fa-envelope"></i> Contact 
+              </a> 
+            </li> 
+          </ul>
+
+        </div> 
+      </div> 
+    </nav>
+</header>
+    <!-- HERO SECTION  -->
+    <main>
+      <section id="home">
+        <header class="bg-primary text-white py-5 mt-5">
+          <div class="container">
+      
+            <div class="row align-items-center">
+              <div class="col-lg-6 text-center text-lg-start">
+                <h1 class="display-4 fw-bold">Welcome to My Shop</h1>
+                <p class="lead">Best products for you</p>
+      
+                <button class="btn btn-dark mt-3">
+                  <i class="fa-solid fa-bag-shopping"></i> Shop Now
+                </button>
+              </div>
+      
+              <div class="col-lg-6 mt-4 mt-lg-0">
+      
+                <div id="mySlider" class="carousel slide" data-bs-ride="carousel">
+      
+                  <div class="carousel-inner">
+      
+                    <div class="carousel-item active">
+                      <img src="https://media.sezane.com/image/upload/c_crop,fl_progressive:semi,h_0.95333333333333,q_auto:best,w_1,x_0,y_0.023333333333333/c_scale,w_658/ek1ytu2urbtxnh692yre.jpg"
+                        class="d-block w-100" height="400">
+                    </div>
+      
+                    <div class="carousel-item">
+                      <img src="https://img.drz.lazcdn.com/static/lk/p/788287593a4b07d40970f909b6006088.jpg_720x720q80.jpg"
+                        class="d-block w-100" height="400">
+                    </div>
+      
+                    <div class="carousel-item">
+                      <img src="https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg"
+                        class="d-block w-100" height="400">
+                    </div>
+      
+                  </div>
+      
+                  <!-- Controls -->
+                  <button class="carousel-control-prev" type="button" data-bs-target="#mySlider" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                  </button>
+      
+                  <button class="carousel-control-next" type="button" data-bs-target="#mySlider" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                  </button>
+      
+                </div>
+      
+              </div>
+      
+            </div>
+      
+          </div>
+      </section>
+      
+    <!-- PRODUCTS SECTION -->
+    <div class="container my-5">
+      <div class="row" id="product-list"></div>
+    </div>
+
+
+    <!-- ABOUT SECTTION  -->
+    <main>
+      <section id="about">
+        <section class="container my-5">
+          <div class="row">
+        
+            <div class="col-md-6 mt-5">
+              <h1 class="fw-bold text-center mb-4 p-3">About us</h1>
+              <h2 class="effect">Who We Are</h2>
+              <p class="effect">
+                Online Shop is a modern e-commerce platform offering quality products at affordable prices.
+              </p>
+        
+              <ul class="effect">
+                <li>✔ Best quality products</li>
+                <li>✔ Fast service</li>
+                <li>✔ Secure shopping experience</li>
+              </ul>
+            </div>
+        
+            <div class="col-md-6">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+                   class="img-fluid rounded" alt="about image">
+            </div>
+        
+          </div>
+        </section>
+
+        <div class="container my-5">
+          <h2 class="text-center mb-4" id="about">What We Sell</h2>
+
+          <!-- CARTS  -->
+          <div class="row text-center">
+            <div class="col-md-3 mb-3">
+              <div class="card p-3">
+                <i class="fa-solid fa-shoe-prints fs-1 mb-2"></i>
+                <h5>Shoes</h5>
+                <p>Comfortable and modern shoes</p>
+              </div>
+            </div>
+        
+            <div class="col-md-3 mb-3">
+              <div class="card p-3">
+                <i class="fa-solid fa-bag-shopping fs-1 mb-2"></i>
+                <h5>Bags</h5>
+                <p>Stylish bags for daily use</p>
+              </div>
+            </div>
+        
+            <div class="col-md-3 mb-3">
+              <div class="card p-3">
+                <i class="fa-solid fa-gem fs-1 mb-2"></i>
+                <h5>Accessories</h5>
+                <p>Jewelry, rings, bracelets</p>
+              </div>
+            </div>
+        
+            <div class="col-md-3 mb-3">
+              <div class="card p-3">
+                <i class="fa-solid fa-shirt fs-1 mb-2"></i>
+                <h5>Clothes</h5>
+                <p>Trendy and affordable fashion</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <div class="container my-5">
+        <h2 class="text-center mb-4" id="part">Why Chose us</h2>
+        <!-- CARTS  -->
+        <!-- CART 1  -->
+        <div class="row text-center">
+          <div class="col-md-4 mb-3">
+            <div class="card p-3">
+              <i class="fa-solid fa-truck-fast"></i>
+              <h5 class="fw-bold">Fast Delivery</h5>
+              <p>We deliver your products quickly and safely to your doorstep.</p>
+            </div>
+          </div>
+      
+          <!-- CART 2 -->
+          <div class="col-md-4 mb-3">
+            <div class="card p-3">
+              <i class="fa-solid fa-tags"></i>
+              <h5 class="fw-bold">Best Prices</h5>
+              <p>We offer high quality products at affordable and fair prices.</p>
+            </div>
+          </div>
+
+      <!-- CART 3  -->
+          <div class="col-md-4 mb-3">
+            <div class="card p-3">
+              <i class="fa-solid fa-star"></i>
+              <h5 class="fw-bold">High Quality</h5>
+              <p>All our products are carefully selected for the best quality.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+      <!-- CART PAGE  -->
+ <section id="cart">
+    <div class="container my-5 text-center">
+      <h2 class="text-center pt-4">Your Cart 🛒</h2>
+    
+      <div id="cart-items"></div>
+    
+      <h4 class="mt-4 text-center">Total: $<span id="total">0</span></h4>
+      <button class="btn btn-dark mt-3" onclick = checkout()>
+        Checkout
+      </button>
+    </div>
+</section>
+    
+    <!-- CONTACT PAGE  -->
+    <section id="contact">
+      <div class="container mt-5 pt-4" >
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <div class="card shadow">
+              <div class="card-header text-center">
+                <h4>Registration Form</h4>
+              </div>
+              <div class="card-body">
+                <form id="registerForm" novalidate>
+      
+                  <!-- Name -->
+                  <div class="mb-3">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="name" required>
+                    <div class="invalid-feedback">Name is required.</div>
+                  </div>
+      
+                  <!-- Email -->
+                  <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                    <div class="invalid-feedback">Enter a valid email address.</div>
+                  </div>
+                   <!-- Password -->
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" id="password" required>
+            <div class="invalid-feedback">
+              Password must be at least 6 characters.
+            </div>
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="mb-3">
+            <label class="form-label">Confirm Password</label>
+            <input type="password" class="form-control" id="confirmPassword" required>
+            <div class="invalid-feedback">Passwords do not match.</div>
+          </div>
+
+          <button type="submit" class="btn btn-dark w-100">Register</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+    </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-dark border-top mt-5 py-4">
+  <div class="container">
+
+    <div class="row g-4">
+
+      <!-- ABOUT -->
+      <div class="col-md-4">
+        <h5 class="fw-bold text-white">Online Shop</h5>
+        <p class="text-white">
+          Best place to find quality products at affordable prices.
+        </p>
+      </div>
+
+      <!-- LINKS -->
+      <div class="col-md-4">
+        <h5 class="fw-bold text-white">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-decoration-none text-white">Home</a></li>
+          <li><a href="about.html" class="text-decoration-none text-white">About</a></li>
+          <li><a href="contact.html" class="text-decoration-none text-white">Contact</a></li>
+          <li><a href="cart.html" class="text-decoration-none text-white">Cart</a></li>
+        </ul>
+      </div>
+
+      <!-- SOCIAL -->
+      <div class="col-md-4">
+        <h5 class="fw-bold text-white">Follow Us</h5>
+
+        <a href="#" class="text-white me-3 fs-5">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <a href="#" class="text-white me-3 fs-5">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#" class="text-white me-3 fs-5">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+
+        <a href="#" class="text-white fs-5">
+          <i class="fa-brands fa-github"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <hr style="color: aliceblue;">
+
+    <div class="text-center text-white small">
+      © 2026 Online Shop. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+
+<!-- JS LINKS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./js/script.js"></script>
